@@ -1,4 +1,4 @@
-import connection from "../dbConfig/db.js";
+import connection from "../dbConfig/dbconfig.js";
 
 const postFeedbackData = (req, res) => {
   const { username, useremail, userfeedback } = req.body;

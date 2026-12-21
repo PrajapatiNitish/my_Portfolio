@@ -6,7 +6,7 @@ import mysql from 'mysql2';
 dotenv.config();
 
 // Build connection of mysql db with backend
-const connection = mysql.createConnection({
+const connectDB = mysql.createConnection({
   host: process.env.DB_HOST,
   user: process.env.DB_USER,
   password: process.env.DB_PASSWORD,
@@ -30,4 +30,4 @@ connection.connect(error => {
 });
 
 
-export default connection;
+export default connectDB;
