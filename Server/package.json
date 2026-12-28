@@ -1,21 +1,27 @@
 {
-  "name": "my_portfolio",
+  "name": "server",
   "version": "1.1.0",
-  "description": "02W07E25_01P07, Today rebuild my portfolio website. and 31F10R25_11P25, Completed the website work",
-  "main": "node server.js",
+  "description": "Backend API for my portfolio website",
+  "main": "index.js",
   "private": true,
+  "type": "module",
   "scripts": {
-    "start": "nodemon server.js"
+    "dev": "nodemon index.js"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/PrajapatiNitish/my_Portfolio.git"
   },
-  "keywords": [],
   "author": "Nitish Prajapati",
   "license": "ISC",
   "bugs": {
     "url": "https://github.com/PrajapatiNitish/my_Portfolio/issues"
   },
-  "homepage": "https://github.com/PrajapatiNitish/my_Portfolio#readme"
+  "homepage": "https://github.com/PrajapatiNitish/my_Portfolio#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.2"
+  }
 }
